@@ -1,0 +1,23 @@
+{
+  "name": "gemini-quota-widget",
+  "version": "1.0.0",
+  "description": "Antigravity remaining quota percentage desktop widget and local plugin with Gemini-chan",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node scripts/control.mjs open",
+    "desktop": "node scripts/control.mjs desktop",
+    "follow": "node scripts/control.mjs follow",
+    "test": "node --test tests/*.test.mjs",
+    "install:mac": "node scripts/install-macos.mjs",
+    "uninstall:mac": "node scripts/uninstall-macos.mjs",
+    "probe:mac": "node scripts/probe-macos.mjs"
+  },
+  "antigravityBuild": "gemini-chan-bubble-20261125",
+  "distributionName": "Antigravity-Gemini-Quota-v1.0",
+  "releaseTag": "antigravity-v1.0.0"
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gemini_quota_widget": {
+      "command": "node",
+      "args": ["runtime/mcp.mjs"],
+      "env": {}
+    }
+  }
+}

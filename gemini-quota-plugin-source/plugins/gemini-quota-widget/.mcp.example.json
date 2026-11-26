@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "gemini_quota_widget": {
+      "command": "node",
+      "args": ["runtime/mcp.mjs"],
+      "env": {
+        "GEMINI_QUOTA_WIDGET_ROOT": "C:\\path\\to\\gemini-quota-widget"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "gemini-quota-widget",
+  "displayName": "Gemini 额度挂件",
+  "description": "在 Antigravity 旁显示紫蓝星瞳 Gemini 娘桌面挂件，实时追踪 Gemini / Flash / Claude 模型池剩余额度与每轮对话消耗。",
+  "version": "1.0.0",
+  "author": "muyuame",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "启动 Gemini 额度挂件",
+    "查看我当前剩余的 Gemini 和模型池额度",
+    "关闭 Gemini 额度挂件"
+  ]
+}
